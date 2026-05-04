@@ -1,0 +1,21 @@
+{
+  "name": "tc-notify",
+  "version": "1.0.0",
+  "description": "TrialConnect patient notification service — GDPR-compliant trial alert digests",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.0",
+    "express-rate-limit": "^8.4.1",
+    "resend": "^4.0.0",
+    "sql.js": "^1.11.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "UNLICENSED"
+}

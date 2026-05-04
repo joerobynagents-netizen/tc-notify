@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your weekly trial update</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 0; padding: 0; background: #f5f5f5; }
+    .container { max-width: 600px; margin: 40px auto; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    .header { background: #1a1a2e; color: #fff; padding: 30px; text-align: center; }
+    .header h1 { margin: 0; font-size: 22px; }
+    .body { padding: 0 30px 30px; }
+    .body p { color: #333; line-height: 1.6; font-size: 16px; }
+    .trials { width: 100%; border-collapse: collapse; }
+    .trials td { padding: 16px; border-bottom: 1px solid #eee; }
+    .trials h3 { margin: 0 0 8px; color: #1a1a2e; font-size: 18px; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 12px; margin-right: 6px; }
+    .badge-phase { background: #e8f4f8; color: #0277bd; }
+    .badge-status { background: #e8f5e9; color: #2e7d32; }
+    .view-link { color: #0277bd; text-decoration: none; font-size: 14px; }
+    .footer { padding: 20px 30px; background: #f9f9f9; border-top: 1px solid #eee; font-size: 13px; color: #999; text-align: center; }
+    .footer a { color: #0277bd; }
+    .unsubscribe-link { color: #c62828; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🧪 Your Weekly Trial Update</h1>
+    </div>
+    <div class="body">
+      <p>We found <strong>{{TRIAL_COUNT}} new trial(s)</strong> matching <strong>{{CONDITIONS}}</strong>.</p>
+      <table class="trials">
+        {{TRIAL_CARDS}}
+      </table>
+    </div>
+    <div class="footer">
+      <p>TrialConnect by Clinical Vendor Compare Ltd<br>
+      <a href="{{PRIVACY_URL}}">Privacy Policy</a> · <a href="{{UNSUBSCRIBE_URL}}" class="unsubscribe-link">Unsubscribe</a></p>
+      <p style="font-size: 12px;">You're receiving this because you subscribed to TrialConnect alerts.</p>
+    </div>
+  </div>
+</body>
+</html>
